@@ -1,0 +1,14 @@
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\bin\Debug\net8.0\AssignmentAdvanced.exe
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\bin\Debug\net8.0\AssignmentAdvanced.deps.json
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\bin\Debug\net8.0\AssignmentAdvanced.runtimeconfig.json
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\bin\Debug\net8.0\AssignmentAdvanced.dll
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\bin\Debug\net8.0\AssignmentAdvanced.pdb
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.GeneratedMSBuildEditorConfig.editorconfig
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.AssemblyInfoInputs.cache
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.AssemblyInfo.cs
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.csproj.CoreCompileInputs.cache
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.dll
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\refint\AssignmentAdvanced.dll
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.pdb
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\AssignmentAdvanced.genruntimeconfig.cache
+D:\backend\Assignment\Assignment-advancedC#\AssignmentAdvancedC#Solution\AssignmentAdvanced\obj\Debug\net8.0\ref\AssignmentAdvanced.dll

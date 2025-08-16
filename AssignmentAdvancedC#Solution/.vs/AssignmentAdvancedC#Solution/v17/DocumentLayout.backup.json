@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\backend\\Assignment\\Assignment-advancedC#\\AssignmentAdvancedC#Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DD43B-D04B-4BD2-B7EE-7B2F837F02F9}|AssignmentAdvanced\\AssignmentAdvanced.csproj|d:\\backend\\assignment\\assignment-advancedc#\\assignmentadvancedc#solution\\assignmentadvanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DD43B-D04B-4BD2-B7EE-7B2F837F02F9}|AssignmentAdvanced\\AssignmentAdvanced.csproj|solutionrelative:assignmentadvanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D57DD43B-D04B-4BD2-B7EE-7B2F837F02F9}|AssignmentAdvanced\\AssignmentAdvanced.csproj|d:\\backend\\assignment\\assignment-advancedc#\\assignmentadvancedc#solution\\assignmentadvanced\\q03\\evennumbershelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D57DD43B-D04B-4BD2-B7EE-7B2F837F02F9}|AssignmentAdvanced\\AssignmentAdvanced.csproj|solutionrelative:assignmentadvanced\\q03\\evennumbershelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EvenNumbersHelper.cs",
+              "DocumentMoniker": "D:\\backend\\Assignment\\Assignment-advancedC#\\AssignmentAdvancedC#Solution\\AssignmentAdvanced\\Q03\\EvenNumbersHelper.cs",
+              "RelativeDocumentMoniker": "AssignmentAdvanced\\Q03\\EvenNumbersHelper.cs",
+              "ToolTip": "D:\\backend\\Assignment\\Assignment-advancedC#\\AssignmentAdvancedC#Solution\\AssignmentAdvanced\\Q03\\EvenNumbersHelper.cs",
+              "RelativeToolTip": "AssignmentAdvanced\\Q03\\EvenNumbersHelper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:39:27.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\backend\\Assignment\\Assignment-advancedC#\\AssignmentAdvancedC#Solution\\AssignmentAdvanced\\Program.cs",
+              "RelativeDocumentMoniker": "AssignmentAdvanced\\Program.cs",
+              "ToolTip": "D:\\backend\\Assignment\\Assignment-advancedC#\\AssignmentAdvancedC#Solution\\AssignmentAdvanced\\Program.cs",
+              "RelativeToolTip": "AssignmentAdvanced\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwD0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T05:27:23.336Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
